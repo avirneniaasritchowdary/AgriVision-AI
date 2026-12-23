@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}AgriVision AI | Smart Farming{% endblock %}
+{% block content %}
+<section class="hero">
+  <div><span class="eyebrow">SMART FARMING • SIMPLE TO USE</span><h1>Better decisions.<br><em>Healthier harvests.</em></h1>
+  <p>Practical farming tools for crop planning, plant health, market awareness and everyday questions.</p>
+  <div class="actions"><a class="btn primary" href="{{ url_for('crop_advisor') }}">Find crop ideas →</a><a class="btn light" href="{{ url_for('disease_check') }}">Check plant health</a></div></div>
+  <div class="hero-art"><div class="sun"></div><div class="field field1"></div><div class="field field2"></div><div class="field field3"></div><div class="plant">🌾</div></div>
+</section>
+<section class="section-head"><div><span class="eyebrow">YOUR FARMING TOOLKIT</span><h2>What do you need today?</h2></div><p>Choose a tool to get started.</p></section>
+<section class="cards">
+  <a class="card" href="{{ url_for('crop_advisor') }}"><div class="card-icon">🌱</div><h3>Crop advisor</h3><p>Explore crop options using your soil type, season and water availability.</p><span class="card-link">Explore crops →</span></a>
+  <a class="card" href="{{ url_for('disease_check') }}"><div class="card-icon">🍃</div><h3>Plant health</h3><p>Upload a clear plant photo and keep it ready for review or future AI analysis.</p><span class="card-link">Upload photo →</span></a>
+  <a class="card" href="{{ url_for('market') }}"><div class="card-icon">📊</div><h3>Market prices</h3><p>See sample crop-price cards. Connect a verified live data source before relying on prices.</p><span class="card-link">View prices →</span></a>
+  <a class="card" href="{{ url_for('chat') }}"><div class="card-icon">💬</div><h3>Farming assistant</h3><p>Describe your farming question and get guidance on what details to collect.</p><span class="card-link">Ask a question →</span></a>
+</section>
+<section class="notice"><span>ℹ️</span><div><b>Important</b><p>AgriVision AI is an early prototype. Crop suggestions and market figures are examples, not live or certified agricultural advice. Verify important decisions with local agriculture experts.</p></div></section>
+{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Plant Health | AgriVision AI{% endblock %}
+{% block content %}<div class="page-title"><span class="eyebrow">PLANT HEALTH</span><h1>Upload a plant photo</h1><p>Use a clear photo in daylight. Include the affected leaf and, if possible, the whole plant.</p></div>
+<div class="panel upload-panel"><div class="upload-icon">📷</div><form method="post" enctype="multipart/form-data"><label class="file-label">Choose image<input type="file" name="plant_photo" accept=".jpg,.jpeg,.png,.webp" required></label><p class="muted">JPG, PNG or WEBP · Maximum 5 MB</p><button class="btn primary" type="submit">Upload photo</button></form>
+{% if uploaded %}<div class="success-box">Photo saved: <b>{{ uploaded }}</b></div>{% endif %}</div>
+<div class="notice"><span>⚠️</span><div><b>No automatic diagnosis yet</b><p>This GitHub starter project does not identify diseases or recommend pesticides. Do not spray chemicals based only on an app result. Ask an agriculture officer or plant-health specialist to confirm.</p></div></div>{% endblock %}

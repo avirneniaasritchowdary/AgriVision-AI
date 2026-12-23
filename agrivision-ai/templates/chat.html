@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Farming Assistant | AgriVision AI{% endblock %}
+{% block content %}<div class="page-title"><span class="eyebrow">ASK A FARMING QUESTION</span><h1>Farming assistant</h1><p>Describe your question and the details that may help an expert answer it.</p></div>
+<div class="panel chat-panel"><div class="bot-row"><div class="bot-avatar">🌱</div><div><b>AgriVision helper</b><p class="muted">Demo assistant · English / Telugu-ready interface</p></div></div>
+<form method="post"><label for="question">Your question</label><textarea id="question" name="question" rows="4" placeholder="Example: My paddy leaves have spots. What information should I collect?" required>{{ question }}</textarea><button class="btn primary" type="submit">Send question</button></form>
+{% if answer %}<div class="answer"><b>Suggested next step</b><p>{{ answer }}</p></div>{% endif %}</div>{% endblock %}

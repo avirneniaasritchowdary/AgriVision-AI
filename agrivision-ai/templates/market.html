@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Market Prices | AgriVision AI{% endblock %}
+{% block content %}<div class="page-title"><span class="eyebrow">KNOW YOUR MARKET</span><h1>Crop market prices</h1><p>Sample values for demonstrating the interface.</p></div>
+<div class="notice"><span>📌</span><div><b>Demo data only</b><p>These figures are not live market prices and must not be used for selling decisions. A live version should use verified mandi/AGMARKNET data and show market, date and unit.</p></div></div>
+<div class="table-wrap"><table><thead><tr><th>Crop</th><th>Sample price</th><th>Data status</th></tr></thead><tbody>{% for item in market %}<tr><td>{{ item.crop }}</td><td>₹{{ item.price }} / quintal</td><td><span class="tag">{{ item.status }}</span></td></tr>{% endfor %}</tbody></table></div>{% endblock %}
